@@ -60,6 +60,16 @@ Start the server with `auth=True` and give each person a link. Refer to
 app = Vuer(auth=True)
 ```
 
+## Stream a headset point cloud
+
+Start [vuer-unity](https://vuer-unity.vuer.ai/) on your Quest 3. On a computer on the same trusted network, save the [Python example](https://github.com/vuer-ai/vuer/blob/main/docs/examples/point_clouds/live_view.py) as `live_view.py`. Use the IP address and code shown in your headset. The script includes its dependencies.
+
+```bash
+uv run live_view.py 192.168.1.23 --code 123456
+```
+
+Open [the viewer](https://vuer.ai?ws=ws://localhost:8012) to see the point cloud and hand joints. The stream uses unencrypted WebSockets. Omit `--code` only if the headset is in open mode.
+
 ## Next steps
 
 - [Wire protocol 2](reference/transport-protocol.md) explains how arrays go on the wire.
