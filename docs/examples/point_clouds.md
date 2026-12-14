@@ -9,6 +9,20 @@ Learn **two methods** for displaying point clouds: loading PLY files from a stat
 
 <img src="figures/pointcloud.png" width="80%">
 
+## Live point cloud and hands from Quest 3
+
+Start [vuer-unity](https://vuer-unity.vuer.ai/) on your headset.
+On a computer on the same trusted network, {download}`download live_view.py <point_clouds/live_view.py>`.
+Run it with the IP address and code shown in the headset.
+
+```bash
+uv run live_view.py 192.168.1.23 --code 123456
+```
+
+Open [the Vuer viewer](https://vuer.ai?ws=ws://localhost:8012) to start streaming.
+The room is colored by height and your hand joints appear in orange.
+The stream is unencrypted. Omit `--code` only when the headset is in open mode.
+
 ## PointCloud Animation
 Animate point clouds using `TimelineControls` and the global `app.update` method to broadcast updates to all connected clients.
 
